@@ -1,0 +1,1 @@
+import{C as s}from"./game-Dsh5aqkV.js";import"./three-BOTPcgey.js";import"./tween-C9YEcV0Y.js";let e=null;class t extends s{constructor(){super("minimized"),this.div.style.display="block"}dispose(){this.div.style.display="none"}static show(){e||(e=new t)}static hide(){e&&(e.dispose(),e=null)}}export{t as MinimizedControl};

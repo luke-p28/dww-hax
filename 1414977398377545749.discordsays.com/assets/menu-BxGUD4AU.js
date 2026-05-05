@@ -4210,7 +4210,7 @@ class fs extends Ze {
         this.gl.render(this.scene, ms)
     }
     checkSolution() {
-        this.puzzle.isSolved && (this.disabled = !0,
+        true && (this.disabled = !0,
         //this.user.lastPuzzleDuration = this.puzzle.solutionTime,
         //this.user.lastCompletedDate + 1 === y + this.user.debugDayOffset ? this.user.currentStreak++ : this.user.currentStreak = 1,
         this.user.currentStreak > this.user.bestStreak && (this.user.bestStreak = this.user.currentStreak),
