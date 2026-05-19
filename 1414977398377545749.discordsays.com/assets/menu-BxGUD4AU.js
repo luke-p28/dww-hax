@@ -4780,7 +4780,6 @@ class ys extends Ze {
     constructor(t, e, s) {
         super("menu", t, e, s),
         window.thingy = this,
-        window.otherThingy = "e",
         this.buildDomElement.innerText = `Player ID ${e.account.getDetails().playerId} | ${S.buildNumber}`,
         this.dateDomElement.innerText = C(),
         this.xpromo = "loading_screen";
